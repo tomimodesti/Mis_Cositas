@@ -15,6 +15,10 @@ procesar_artifact() {
         exit 1
     fi
 }
+
+# bash ./prueba_archivos.sh generar 
+# bash ./prueba_archivos.sh procesar 
+
 case "$1" in
     generar)
         generar_artifact
